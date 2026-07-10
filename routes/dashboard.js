@@ -11,4 +11,8 @@ router.route('/logout')
 .get((req, res, next) => {
 res.redirect('/login')
 })
+<<<<<<< HEAD
 module.exports = router
+=======
+module.exports = router
+>>>>>>> e7b3934ad60e95565e509743f12c1405fb911213

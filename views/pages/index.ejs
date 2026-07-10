@@ -1,5 +1,6 @@
 <!doctype html>
 <html>
+<<<<<<< HEAD
   <?- include('../partials/head') -?>
   <body>
     <?- include('../partials/header') -?> <?- include('../partials/nav') -?>
@@ -82,3 +83,37 @@
     </div>
   </body>
 </html>
+=======
+<?- include('../partials/head') -?>
+<body>
+<?- include('../partials/header') -?>
+<?- include('../partials/nav') -?>
+<div class=" text-center">
+<h1><?= pageData.title ?></h1>
+<p class="fs-4 text-info">Welcome to <?= pageData.title ?></p>
+</div>
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://i.pinimg.com/736x/d0/43/53/d04353918e976e8a346b5a3418866b73.jpg" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.pinimg.com/originals/6f/8a/cf/6f8acff6635218cd70b5c53bcc89cda1.jpg"  alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://i.pinimg.com/originals/b8/f1/5a/b8f15ac2a2d1bc7d0e1dd9c4e65cb5a5.jpg?nii=t" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<?- include('../partials/footer') -?>
+</body>
+</html>
+>>>>>>> e7b3934ad60e95565e509743f12c1405fb911213
